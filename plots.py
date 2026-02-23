@@ -1,0 +1,14 @@
+import matplotlib.pyplot as plt
+
+def simple_plot():
+    x = [1, 2, 3, 4, 5]
+    y = [10, 20, 25, 30, 40]
+    
+    plt.plot(x, y, marker='o')
+    plt.title("Simple Line Plot")
+    plt.xlabel("X-axis")
+    plt.ylabel("Y-axis")
+    plt.show()
+
+if __name__ == "__main__":
+    simple_plot()
